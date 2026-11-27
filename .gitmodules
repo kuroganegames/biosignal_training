@@ -1,6 +1,3 @@
-[submodule "work_sim/uwhv"]
-	path = work_sim/uwhv
-	url = https://github.com/uw-biomedical-ml/uwhvf.git
 [submodule "eye_movement/EyeMovementDetectorEvaluation"]
 	path = eye_movement/EyeMovementDetectorEvaluation
 	url = https://github.com/richardandersson/EyeMovementDetectorEvaluation.git
